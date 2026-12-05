@@ -252,7 +252,7 @@
     "title": "Designer 2.0 New Features"
   },
   "40736654972563": {
-    "hash": "2829eaceb6247766413c54ee9619e24e09465f45aa39d87194d576a0e7e2b54f",
+    "hash": "c70487e62017f85a1253fd224eeedec315d14734c26be9189d35b31e50ff2011",
     "slug": "optisigns-pro-promax-player-troubleshooting-guide-40736654972563",
     "url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
     "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide"
@@ -270,7 +270,7 @@
     "title": "Disk Encryption"
   },
   "40147900639891": {
-    "hash": "5d17749d19912f90a94452ecb76561274d7124d52c679933ac3271851bc1f428",
+    "hash": "f9a9a0650a283138056121c0743f9ee6ff6dfb9f263286a5c635102d81cc7e64",
     "slug": "optistick-troubleshooting-guide-40147900639891",
     "url": "https://support.optisigns.com/hc/en-us/articles/40147900639891-OptiStick-Troubleshooting-Guide",
     "title": "OptiStick Troubleshooting Guide"
@@ -294,7 +294,7 @@
     "title": "Handle OAuth Authentication using API Gateway Pre-request Configuration"
   },
   "38062664690195": {
-    "hash": "5a8b0ba11df7d433ccedaee315e63e54c5d6d88b1e69d2585c097bb151d9ad71",
+    "hash": "065cb8098549428d9d9d7cd2ac9b62c1bd7c90b9338a9adffd2cc32dc1a44ed9",
     "slug": "tagging-in-optisigns-38062664690195",
     "url": "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns",
     "title": "Tagging in OptiSigns"
@@ -462,13 +462,13 @@
     "title": "How to Change Engage/Kiosk Style Preferences"
   },
   "27690296225555": {
-    "hash": "d3a67dde56636ecfdd1dc4b90ff44a218bc572b1d9381883fae4678a2e0876ce",
+    "hash": "131b2faaa81fa7c7a0502ca6ea224974dfe86a1068da90b56aef75bda43d2f16",
     "slug": "ai-camera-app-quick-start-27690296225555",
     "url": "https://support.optisigns.com/hc/en-us/articles/27690296225555-AI-Camera-App-Quick-Start",
     "title": "AI Camera App - Quick Start"
   },
   "27463953562899": {
-    "hash": "358bdeb47548469ab51f9478ded98e674d1c6e7931a331066aa7d2f51ceb8625",
+    "hash": "64fa3c2ba72be9e08dd0e5789135ab8759d039ba58aea44264a966ec8e7444f5",
     "slug": "amazon-tv-firestick-troubleshooting-guide-27463953562899",
     "url": "https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide",
     "title": "Amazon TV / FireStick Troubleshooting Guide"
@@ -534,13 +534,13 @@
     "title": "How to enable auto-start on FireOS 8 devices like Amazon Fire TV Stick 4K Gen 2 (2023 model)"
   },
   "23030445716883": {
-    "hash": "e4ed128175ed7757a638f351b1a242dea365e31522108030787587f2ce1e8815",
+    "hash": "11146aa3e41db79fecbba90167e3b44e14e81ea702d0bda79a66e63dad2b160b",
     "slug": "how-to-setup-aericast-meet-wireless-video-conferencing-23030445716883",
     "url": "https://support.optisigns.com/hc/en-us/articles/23030445716883-How-to-setup-AeriCast-Meet-Wireless-Video-Conferencing",
     "title": "How to setup AeriCast Meet (Wireless Video Conferencing)"
   },
   "22875592994195": {
-    "hash": "f225b1096cad7f053573a2906c49bf112b150ae6131803cced73c8b681769fc0",
+    "hash": "865767c770046b4ff0ec572abf96be071f3ce02d0521d7ebae29408fb6adf08a",
     "slug": "how-to-integrate-api-and-publish-api-data-via-optisync-22875592994195",
     "url": "https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync",
     "title": "How to Integrate API and Publish API Data via OptiSync"
@@ -558,7 +558,7 @@
     "title": "Sharing Playlists and Folders with External Users"
   },
   "20879903340947": {
-    "hash": "42dfdaeccf7e962ac5b3214b9c7722980bf0ea5d2c0c680bf400928e89947d05",
+    "hash": "a9b8d523e2e1652c127194e85be142a5a98ee62a79438ba11c577e3411111e39",
     "slug": "how-to-use-content-tags-in-the-playlist-20879903340947",
     "url": "https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-Content-Tags-in-The-Playlist",
     "title": "How to Use Content Tags in The Playlist"
@@ -594,7 +594,7 @@
     "title": "How to Control and Schedule Playlist Items"
   },
   "19589190970771": {
-    "hash": "8451da9167d832413120a1094cefc7d92a1cd888e4ff65f6f3b5c8b912f04e33",
+    "hash": "6acf95884854614cb038850bb92c015e98ff79f2857535109da4a2daac1c4b1d",
     "slug": "how-to-use-secured-dashboard-app-19589190970771",
     "url": "https://support.optisigns.com/hc/en-us/articles/19589190970771-How-to-use-Secured-Dashboard-App",
     "title": "How to use Secured Dashboard App"
@@ -762,7 +762,7 @@
     "title": "Manually control playlist playback with OptiSigns"
   },
   "4416542923667": {
-    "hash": "787ff24a3b9a395bb7fca1fd27e34936c4fa5607ebbf59a59c653c34fb6bcfae",
+    "hash": "0558af17170904ea497db2cdeaf56915db87216e316f972f3431b6a434703b74",
     "slug": "how-to-perform-mass-provisioning-with-optisigns-4416542923667",
     "url": "https://support.optisigns.com/hc/en-us/articles/4416542923667-How-to-Perform-Mass-Provisioning-with-OptiSigns",
     "title": "How to Perform Mass Provisioning with OptiSigns"
@@ -912,7 +912,7 @@
     "title": "How to enable SSH for your Raspberry Pi"
   },
   "1500006130902": {
-    "hash": "38feeb8e0dc65e3c81b032355edd5da1cc9c057de14ddef098df3ff55a46a828",
+    "hash": "4fb20a3e1be8a04dd736c2de3691079dfca1e7948772c1bca1038c2049d185ee",
     "slug": "how-to-use-the-live-tv-with-ads-app-1500006130902",
     "url": "https://support.optisigns.com/hc/en-us/articles/1500006130902-How-to-Use-the-Live-TV-with-Ads-App",
     "title": "How to Use the Live TV with Ads App"
@@ -1002,7 +1002,7 @@
     "title": "Audience Intelligence (AI Camera) FAQs"
   },
   "360058936513": {
-    "hash": "ee28ccff50b5c2693aa2c07dd5981b13ec4badab929f249b7a26fadbb9c3c7f5",
+    "hash": "4591908d31e0133bef3a081b39ca89a7af3e18e64653b9b4a53b1c2b82e4cdca",
     "slug": "advanced-proof-of-play-or-playback-report-360058936513",
     "url": "https://support.optisigns.com/hc/en-us/articles/360058936513-Advanced-Proof-of-Play-or-Playback-report",
     "title": "Advanced: Proof of Play (or Playback report)"
@@ -1068,7 +1068,7 @@
     "title": "How to Use Overlay layers with OptiSigns"
   },
   "360048914673": {
-    "hash": "6a805d5ce4d7b6e8b9fab9becab310ab730c8b0c5b22d58a75fee595e230bc2d",
+    "hash": "8cff7ff90df8fbc9425f3acbfff2c204bec39cf46c04bc1d329ba913a6bcee58",
     "slug": "edit-screen-what-does-each-option-do-360048914673",
     "url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do",
     "title": "Edit Screen: What does each option do?"
@@ -1164,7 +1164,7 @@
     "title": "How to Use the Jira App"
   },
   "360037391854": {
-    "hash": "d27c8d121c4b9f5b31a0454d50c5fae8181100ad95ec7a1e53d5c3a1f7750a0d",
+    "hash": "0b786087d080ef611e76b6630058c761a9ce63357e7fdb26642023ac5fe615e9",
     "slug": "how-to-display-content-from-websites-that-require-a-login-360037391854",
     "url": "https://support.optisigns.com/hc/en-us/articles/360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login",
     "title": "How to Display Content From Websites That Require a Login"
@@ -1206,7 +1206,7 @@
     "title": "How to Create a Scrolling Strip or Bar"
   },
   "360026559573": {
-    "hash": "8a29824dbdda97d1a8fd5cda1c2b604dbe8bd3a94706bd6a022101879e009802",
+    "hash": "bfccb4173ac4b1b8e793271c2c9f6cc0d0cedc1346c0e70b686a1791153d854d",
     "slug": "how-to-create-and-use-the-split-screen-app-360026559573",
     "url": "https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App",
     "title": "How to Create and Use the Split Screen App"
@@ -1242,7 +1242,7 @@
     "title": "How to Upload & Manage Your Files/ Assets"
   },
   "360016342373": {
-    "hash": "3344ee2355e9fabca4b6820f1a3afd29f6675a0ce98bb61929ced66d187929a3",
+    "hash": "3e06cb12a0145c13ca6f483c1976fe856ccf94038f53e642cd04cb38b46d43db",
     "slug": "what-types-of-files-are-supported-360016342373",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016342373-What-types-of-files-are-supported",
     "title": "What types of files are supported?"
@@ -1284,7 +1284,7 @@
     "title": "How to Fix the Scaling Issue on OptiSigns Android Devices"
   },
   "25607930101907": {
-    "hash": "1aa607ddf6f69e63ad0854f54615083601e4ffb5646dfccda7afc117f62c8911",
+    "hash": "9e567773d19130c992aa995c0f0d70d15da3aa7eb52080a6d0eeb4cdf9c54b23",
     "slug": "how-to-get-the-most-out-of-your-digital-signs-25607930101907",
     "url": "https://support.optisigns.com/hc/en-us/articles/25607930101907-How-to-get-the-most-out-of-your-Digital-Signs",
     "title": "How to get the most out of your Digital Signs"
@@ -1428,7 +1428,7 @@
     "title": "Kiosk10"
   },
   "42436941395475": {
-    "hash": "10ba2037686669da6e98a23eb029fa3dd139b459e08642daa5371055b5c2ffe0",
+    "hash": "526de975c9edd282c59534127429b72b327bd78cb36b4b11895281ec6a43aada",
     "slug": "widgets-in-designer-42436941395475",
     "url": "https://support.optisigns.com/hc/en-us/articles/42436941395475-Widgets-in-Designer",
     "title": "Widgets in Designer"
@@ -1476,7 +1476,7 @@
     "title": "How to use Approval Workflow feature"
   },
   "360021855653": {
-    "hash": "162acb63fa855c98df2d9b904b0114205182aec62f8f82c4389dd80e8ae3878a",
+    "hash": "3eb98cce57d21d77987e3d7a8691083e3ba15e572065ca8cf8220e31eae6cee4",
     "slug": "what-hardware-and-devices-are-supported-360021855653",
     "url": "https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported",
     "title": "What hardware and devices are supported?"
@@ -1590,7 +1590,7 @@
     "title": "Amazon Signage Devices: Signage Sticks and Signage Displays"
   },
   "14502723487379": {
-    "hash": "0beb5d3d64c31365a899875be1aab2e21d34dd74c20a1d14df2309440fc2d147",
+    "hash": "2c0a43c13c72d0a67d4c16b727036acd9dc98873758714a9d9d6a28ff396a07e",
     "slug": "how-to-use-aericast-add-on-for-wireless-presentation-and-vid-14502723487379",
     "url": "https://support.optisigns.com/hc/en-us/articles/14502723487379-How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing",
     "title": "How to use AeriCast Add-on for Wireless Presentation and Video Conferencing"
@@ -1674,7 +1674,7 @@
     "title": "Brand Kit and Enforcing Brand Guidelines"
   },
   "21449362442003": {
-    "hash": "d7b6d4c8f2d7216ef15b6068f350af6bef02d9c1cc7789a6adcf3c0157a71df4",
+    "hash": "4a781b16fe9b8f608f3e5e5f6f3cafe5061aa5e178ee3f19f7a26b5a2f443f43",
     "slug": "update-optisigns-player-on-optisigns-pro-player-gen-2-via-sc-21449362442003",
     "url": "https://support.optisigns.com/hc/en-us/articles/21449362442003-Update-OptiSigns-player-on-OptiSigns-Pro-Player-Gen-2-via-script",
     "title": "Update OptiSigns player on OptiSigns Pro Player (Gen 2) via script"
@@ -2100,7 +2100,7 @@
     "title": "How to use Kiosk Lite (formerly known as Interactive Kiosk app)"
   },
   "360052827713": {
-    "hash": "4e6ac4e80947c643fe6f8ba660b72741c8205be52c43b29be0629359c1ebea1a",
+    "hash": "478acc5a89401ee7e7962c7b689208067b786b5c47d7be0a4b74d91e9d678c01",
     "slug": "how-to-use-the-flash-message-app-360052827713",
     "url": "https://support.optisigns.com/hc/en-us/articles/360052827713-How-to-Use-the-Flash-Message-App",
     "title": "How to Use the Flash Message App"
@@ -2154,13 +2154,13 @@
     "title": "How to use Facebook Video App"
   },
   "360050665413": {
-    "hash": "f68dd7471ed74dba400cb7eb4b537c8068ca87b6614ec40394ad5b3811873874",
+    "hash": "353e7a30f3d367c4ced295e9ae888ef016a75b98cf3b8495ccd40105da24f5ca",
     "slug": "how-to-use-the-dropbox-app-360050665413",
     "url": "https://support.optisigns.com/hc/en-us/articles/360050665413-How-to-Use-the-Dropbox-App",
     "title": "How to Use the Dropbox App"
   },
   "360050665253": {
-    "hash": "a096a63f4c639b44b573e2e80c685d427be133362cc63af7207f7f687dbd2c39",
+    "hash": "15cb096a0e79f94096ff896af4fb94516db9bccbdf060d5555be3c90a3bc856f",
     "slug": "how-to-use-the-onedrive-app-360050665253",
     "url": "https://support.optisigns.com/hc/en-us/articles/360050665253-How-to-Use-the-OneDrive-App",
     "title": "How to Use the OneDrive App"
