@@ -1,4 +1,10 @@
 {
+  "58353855836307": {
+    "hash": "f2a89112d7219d106a0a5f55fed1b4fbf19c7bcde647ce1e4a58a3d483cc2ddf",
+    "slug": "how-to-use-trash-to-restore-deleted-content-58353855836307",
+    "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content",
+    "title": "How to Use Trash to Restore Deleted Content"
+  },
   "58092679349907": {
     "hash": "79b4cab5731a8efeb0bac7fd6f25fae254599f8df69d8fd8d0f2e4c3fd23ef6d",
     "slug": "how-to-use-the-25live-app-58092679349907",
@@ -114,7 +120,7 @@
     "title": "Broadcast: Send Scheduled Snapshots of Your Dashboards"
   },
   "54095075680275": {
-    "hash": "435538ff69ddadc5c826b2ad52452215bd22944244b1ef24f064b867f77e6f44",
+    "hash": "7ce0460815428953ccd07230900263230efbeeda8f8fa9307ebe9e20af5d8a1b",
     "slug": "optidev-add-on-free-trial-and-pricing-54095075680275",
     "url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing",
     "title": "OptiDev Add-on - Free Trial and Pricing"
@@ -690,7 +696,7 @@
     "title": "Build Integrations Using the OptiSigns Enterprise App"
   },
   "13097501958291": {
-    "hash": "9e4fa96216ed4e7a4e7bf167ec937b8c4090dd9548bac90a062eaaf787491d07",
+    "hash": "b203a069e5f692fe4e976c9dbb8de8c0d47143634ef3fd2d6fcceca73e5270e6",
     "slug": "optisigns-iot-sensor-add-on-quick-start-13097501958291",
     "url": "https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start",
     "title": "OptiSigns IoT Sensor Add-on - Quick Start"
@@ -966,7 +972,7 @@
     "title": "How to Use the YouTube Playlist App with OptiSigns"
   },
   "1500000493782": {
-    "hash": "9492425e5fddd54cedea8709b65e34ca5617f3820a53d90ad34fe21aa036a876",
+    "hash": "6f719ec290c561754bedf5bceaa8cfad41fae1b0b064655c85008d84af1db128",
     "slug": "billing-changing-plans-or-screen-counts-1500000493782",
     "url": "https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts",
     "title": "Billing: Changing Plans or Screen Counts"
@@ -1026,7 +1032,7 @@
     "title": "Advanced: How to Install & Activate OptiSigns Remote Agent on Windows"
   },
   "360055486554": {
-    "hash": "6e01115610fa3d357afb934d299d8a7775533438d1837e9a865e2613ccd618d4",
+    "hash": "1a2c80c86dab311a4346e2bb40567a22b2e68475883dff2f5310828242175a40",
     "slug": "remotely-control-and-command-optisigns-devices-360055486554",
     "url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
     "title": "Remotely Control and Command OptiSigns Devices"
@@ -1212,7 +1218,7 @@
     "title": "How to Create and Use the Split Screen App"
   },
   "360025661053": {
-    "hash": "74f4464f58a34826375ef88f5c5940043d753d2cc6ed103ec54c57f963b6cb33",
+    "hash": "3a67c14616f670b14dc815f76dd7c022fbeca6c85d2c984a8cbf20ae9ff4de30",
     "slug": "how-can-i-remove-delete-uploaded-files-or-assets-360025661053",
     "url": "https://support.optisigns.com/hc/en-us/articles/360025661053-How-Can-I-Remove-Delete-Uploaded-Files-or-Assets",
     "title": "How Can I Remove/Delete Uploaded Files or Assets?"
@@ -1374,7 +1380,7 @@
     "title": "I received the OptiSigns device but it's OnHold and cannot assign content"
   },
   "17639078588691": {
-    "hash": "c7ac2ab5cc50ed829490034467d50d11542b2faafebf70079d2467a7a003cdcf",
+    "hash": "757c386a8e49bfc1653a9a1688d25971824e902b73c221c25127e1681a98884a",
     "slug": "cancel-pause-or-downgrade-your-subscription-17639078588691",
     "url": "https://support.optisigns.com/hc/en-us/articles/17639078588691-Cancel-Pause-or-Downgrade-Your-Subscription",
     "title": "Cancel, Pause or Downgrade Your Subscription"
@@ -1440,7 +1446,7 @@
     "title": "How to Display Dynamic Event Schedules Using OptiSync"
   },
   "17129313173395": {
-    "hash": "123a8ee1f393ace926ee6a8ce4a68a317a404643be85791835b02e3b73fe4e4d",
+    "hash": "5b505a8392262fd438da7b507f91a5bb3da36da817b2f74939448cf049d340be",
     "slug": "billing-for-multiple-locations-sub-accounts-and-team-billing-17129313173395",
     "url": "https://support.optisigns.com/hc/en-us/articles/17129313173395-Billing-for-Multiple-Locations-Sub-Accounts-and-Team-Billing",
     "title": "Billing for Multiple Locations: Sub-Accounts and Team Billing"
@@ -1638,7 +1644,7 @@
     "title": "Tutorial: Creating Schedules and Adding Schedule Items Using GraphQL"
   },
   "35577511423635": {
-    "hash": "ba2620f83d2a5746137b86749f70be6c3e61c1e9f05df6ef032b57686ea27802",
+    "hash": "ad0c6faa8fe79ff2a2ee368eb01cb871aef112ded92c10fb93a2f82c38b15b68",
     "slug": "optisigns-pro-player-advanced-features-35577511423635",
     "url": "https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features",
     "title": "OptiSigns Pro Player Advanced Features"
