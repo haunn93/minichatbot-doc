@@ -1,4 +1,28 @@
 {
+  "59043718910611": {
+    "hash": "83e91a97cd8de161b596a331828f485b89f9d8783c6aa4b1890c6c5dfd252821",
+    "slug": "mute-a-screen-or-change-its-volume-59043718910611",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume",
+    "title": "Mute a Screen or Change Its Volume"
+  },
+  "59043702015891": {
+    "hash": "cfff050f087ed71282a4859606300ff6919bed591448043883eefdb5f3ce3fc0",
+    "slug": "get-a-new-pairing-code-for-your-screen-59043702015891",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen",
+    "title": "Get a New Pairing Code for Your Screen"
+  },
+  "59043693139603": {
+    "hash": "78231a43e84234dfffff02f253ebe858599a3440b1c9b9ff517413693a33b77c",
+    "slug": "optisigns-plans-and-pricing-59043693139603",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing",
+    "title": "OptiSigns Plans and Pricing"
+  },
+  "59039625496211": {
+    "hash": "9f4a8603374ebcc443a215ab640fe2866208a64124964f4c93eb72727610436a",
+    "slug": "forgot-your-password-or-didn-t-get-the-reset-email-59039625496211",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email",
+    "title": "Forgot Your Password or Didn't Get the Reset Email"
+  },
   "58353855836307": {
     "hash": "f2a89112d7219d106a0a5f55fed1b4fbf19c7bcde647ce1e4a58a3d483cc2ddf",
     "slug": "how-to-use-trash-to-restore-deleted-content-58353855836307",
@@ -54,7 +78,7 @@
     "title": "How to Use the Air Quality Index App"
   },
   "56493703696659": {
-    "hash": "d0a15efe7f11ce1512df79378353f91f785ee1ee5baf65818149e343135ae532",
+    "hash": "baef5f6bb8f51e7ba13272415b8e3b966e8cd139eb7d138b6426e91f5dcdd87f",
     "slug": "how-to-display-datadog-dashboards-on-optisigns-56493703696659",
     "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
     "title": "How to Display Datadog Dashboards on OptiSigns"
@@ -102,7 +126,7 @@
     "title": "Connect SharePoint News to OptiSigns Digital Signage"
   },
   "55447693635731": {
-    "hash": "3f5b38b4a1b8b975ea87a00c694282c9caaf87b6ef3bb17b5860cf6f481a4262",
+    "hash": "cc08fa29ed9294a6fb4fbfab33a09be67f2afd2baeb6abf92c411d4ae4b9ec78",
     "slug": "how-to-display-grafana-dashboards-on-optisigns-55447693635731",
     "url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns",
     "title": "How to Display Grafana Dashboards on OptiSigns"
@@ -132,7 +156,7 @@
     "title": "How to Display Databricks Dashboards on OptiSigns"
   },
   "53497007807251": {
-    "hash": "e9ba5f1473c3b595fe184bfa58222f3b19803f4536532d23270bb9f742f08ae6",
+    "hash": "f8bc1009a21790204070ff4e541eddca2d954f60375c8c0f62fbc6a68ea4ea8f",
     "slug": "device-management-and-mass-provisioning-53497007807251",
     "url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning",
     "title": "Device Management and Mass Provisioning"
@@ -258,7 +282,7 @@
     "title": "Designer 2.0 New Features"
   },
   "40736654972563": {
-    "hash": "c70487e62017f85a1253fd224eeedec315d14734c26be9189d35b31e50ff2011",
+    "hash": "1c66f5295fe3400acf4737ba476364166eec4c55341df2b65354491a272fffd7",
     "slug": "optisigns-pro-promax-player-troubleshooting-guide-40736654972563",
     "url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
     "title": "OptiSigns Pro/ProMax Player Troubleshooting Guide"
@@ -300,7 +324,7 @@
     "title": "Handle OAuth Authentication using API Gateway Pre-request Configuration"
   },
   "38062664690195": {
-    "hash": "065cb8098549428d9d9d7cd2ac9b62c1bd7c90b9338a9adffd2cc32dc1a44ed9",
+    "hash": "6cbd0e6582e07d00d21ec55e793b55777cadd1d4010c3031eb29cf176c6d66c8",
     "slug": "tagging-in-optisigns-38062664690195",
     "url": "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns",
     "title": "Tagging in OptiSigns"
@@ -480,7 +504,7 @@
     "title": "Amazon TV / FireStick Troubleshooting Guide"
   },
   "27458261258387": {
-    "hash": "a0a330951938b90e306a1aaa5d11cceaa4f87dbda0fc8ca14a73d88f3baae5e1",
+    "hash": "3f91fcf243690b9b39e585e986d9c0b7335d9ae19b7921f76a4a0d2a3ea56712",
     "slug": "move-screens-or-devices-from-one-account-to-another-27458261258387",
     "url": "https://support.optisigns.com/hc/en-us/articles/27458261258387-Move-Screens-or-Devices-from-One-Account-to-Another",
     "title": "Move Screens or Devices from One Account to Another"
@@ -618,7 +642,7 @@
     "title": "Push Contents to your Screens"
   },
   "18823504383891": {
-    "hash": "c8a8aa6f002e0ef75924f6feec43ac114d38411d4198cc18a7a9aa5c8d69d5cc",
+    "hash": "5c6f377491613a6ddd27bb7df6dfd5f59cc678e9ab9ba58e66fffb40e07b5391",
     "slug": "optisigns-getting-started-guide-18823504383891",
     "url": "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide",
     "title": "OptiSigns - Getting Started Guide"
@@ -960,7 +984,7 @@
     "title": "How to mix playlists and maintain screen time share with OptiSigns Content Rotation App"
   },
   "360061576673": {
-    "hash": "359f4ab9105984f089918f185a3987905df185b573f15890d09df3df4a86aa48",
+    "hash": "550f90972ef768d7e957111a77af4e63853c2d04dcda9c2d9efccd20ea5e9879",
     "slug": "advanced-enforce-sso-login-for-your-account-360061576673",
     "url": "https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account",
     "title": "Advanced: Enforce SSO login for your account"
@@ -1032,7 +1056,7 @@
     "title": "Advanced: How to Install & Activate OptiSigns Remote Agent on Windows"
   },
   "360055486554": {
-    "hash": "1a2c80c86dab311a4346e2bb40567a22b2e68475883dff2f5310828242175a40",
+    "hash": "446ab1ef9b0d188fa4ad59d6386f0cf81f4ecf55ef41064863b7647bb4050610",
     "slug": "remotely-control-and-command-optisigns-devices-360055486554",
     "url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
     "title": "Remotely Control and Command OptiSigns Devices"
@@ -1056,7 +1080,7 @@
     "title": "How To Connect To WiFi For Raspberry Pi"
   },
   "360056090593": {
-    "hash": "261c978e5536d0f80e6a4b93f6b6e379f20c7ecdd072c7ac8eafed8c1cfb50b2",
+    "hash": "c5f481424372a799f6ea54fe365009493233ee9690574a2268d3c0cb572ccbc1",
     "slug": "optisigns-side-menu-options-360056090593",
     "url": "https://support.optisigns.com/hc/en-us/articles/360056090593-OptiSigns-Side-Menu-Options",
     "title": "OptiSigns Side Menu Options"
@@ -1092,7 +1116,7 @@
     "title": "Amazon Fire Stick and security considerations"
   },
   "360046356113": {
-    "hash": "e8aea985e7635377576e6bcdbb2b791591cbaa3016e5e97546dbc959b0b32c87",
+    "hash": "1ae84f462a6ee3a442f904fd14d40d4e9ca8754dcd15b8641b36fbf55e6f7ede",
     "slug": "advanced-security-managing-user-roles-360046356113",
     "url": "https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles",
     "title": "Advanced Security: Managing User Roles"
@@ -1182,7 +1206,7 @@
     "title": "My image, content are bleeding off the screens with Fire TV (need screen calibration)"
   },
   "360034883113": {
-    "hash": "95b129bc8dbdf9a6bd5ee2a2473347bcff84ac6b23f98e3e42d4d33406411508",
+    "hash": "e5521957944c9c0c64cbc21318c11806b0c44a58c7e2027268435efa1c2316d1",
     "slug": "working-with-teams-and-security-levels-360034883113",
     "url": "https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels",
     "title": "Working with Teams and Security Levels"
@@ -1308,7 +1332,7 @@
     "title": "How to get the list of playlists where the asset is used"
   },
   "4414563797139": {
-    "hash": "2fec09de7b7b54ca04d7ab91a04404cf5af8b43355750c6b9b0b5588f7773523",
+    "hash": "57057e44f90009ee1e42172f8836b6a61e8f5dbe257389ce0cc47db4b12ee577",
     "slug": "generate-manage-an-optisigns-api-key-4414563797139",
     "url": "https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-an-OptiSigns-API-Key",
     "title": "Generate & Manage an OptiSigns API Key"
@@ -1362,7 +1386,7 @@
     "title": "ProMax"
   },
   "35626165056787": {
-    "hash": "e2e8efc23d6f2aece958a0de930fa22c8856b5bfe4b93c1592304c3016f6b8f3",
+    "hash": "a88fc8e64e6b8d26b216eda8ddb5e8dc65f89025695c2417a3e9a9591e73fb83",
     "slug": "how-to-contact-optisigns-support-35626165056787",
     "url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
     "title": "How to Contact OptiSigns Support"
@@ -1392,7 +1416,7 @@
     "title": "How to install OptiSigns Player on Apple TV"
   },
   "4414563863827": {
-    "hash": "56f3a45c064ff7c90bfce7d9db6fe092dc9d3d6a1b42a5462b9cba1928f1e624",
+    "hash": "e8bbaeb44436418c90da8cad9e8d089adb9a3f9b4432737e5001020ee6973cb2",
     "slug": "get-started-with-optisigns-api-4414563863827",
     "url": "https://support.optisigns.com/hc/en-us/articles/4414563863827-Get-Started-with-OptiSigns-API",
     "title": "Get Started with OptiSigns API"
@@ -1554,13 +1578,13 @@
     "title": "Raspberry Pi"
   },
   "360016990233": {
-    "hash": "2c14af4ec12be76bd5b8172d4e55428b75a75b71f43b992d274665227e454f73",
+    "hash": "cfe33f109db645bae348237d66e058573c3f83c18d9f29b502fbbabd80a0ea86",
     "slug": "multi-users-invite-your-team-members-to-your-account-360016990233",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account",
     "title": "Multi-users: Invite your team members to your account"
   },
   "360016374813": {
-    "hash": "b2266dd19dbdf9e6a309488e6f615552a016e167f34cf17bde860ed2bf72853c",
+    "hash": "02fbc1d70321e12d0b8d1b4253073378dbb3fdb4f6ad741f655f001705a7aed4",
     "slug": "set-up-add-or-unpair-a-screen-360016374813",
     "url": "https://support.optisigns.com/hc/en-us/articles/360016374813-Set-Up-Add-or-Unpair-a-Screen",
     "title": "Set Up, Add, or Unpair a Screen"
@@ -1602,7 +1626,7 @@
     "title": "How to use AeriCast Add-on for Wireless Presentation and Video Conferencing"
   },
   "4404616314515": {
-    "hash": "20e5b202b6a1b813a40d7b835bf1740a79059c210173ecb07cb49e3be5a3a945",
+    "hash": "e626b8faa2e872093d46ec9bde04c07957c91144606ce1d079625d7403a580fb",
     "slug": "how-to-change-account-owners-4404616314515",
     "url": "https://support.optisigns.com/hc/en-us/articles/4404616314515-How-to-Change-Account-Owners",
     "title": "How to Change Account Owners"
@@ -1644,7 +1668,7 @@
     "title": "Tutorial: Creating Schedules and Adding Schedule Items Using GraphQL"
   },
   "35577511423635": {
-    "hash": "ad0c6faa8fe79ff2a2ee368eb01cb871aef112ded92c10fb93a2f82c38b15b68",
+    "hash": "fec6397b3711015759c66a0f08e75f5a3113709d49b365eb22df47481fea348c",
     "slug": "optisigns-pro-player-advanced-features-35577511423635",
     "url": "https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features",
     "title": "OptiSigns Pro Player Advanced Features"
@@ -2352,7 +2376,7 @@
     "title": "How to use Embed App"
   },
   "360024859713": {
-    "hash": "384c1b356e545389455921227728ab4e52de8e03c105929c6f6546fc874715f6",
+    "hash": "fed3b4e3c1989288945a00921149f101de9e91498713b8e42680e204b0db4d3f",
     "slug": "how-to-display-microsoft-power-bi-dashboards-reports-with-op-360024859713",
     "url": "https://support.optisigns.com/hc/en-us/articles/360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns",
     "title": "How to Display Microsoft Power BI Dashboards & Reports with OptiSigns"
